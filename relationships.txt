@@ -1,0 +1,13 @@
+team:litigation#member@user:priya
+team:litigation#member@user:tom
+team:tax#member@user:marcus
+matter:harbour_v_oakes#lead@user:helen
+matter:harbour_v_oakes#staff@team:litigation#member
+matter:harbour_v_oakes#staff@team:tax#member
+matter:harbour_v_oakes#screened@user:tom
+matter:orchard_trust#lead@user:marcus
+case_file:witness_statement#matter@matter:harbour_v_oakes
+case_file:witness_statement#author@user:priya
+case_file:valuation_report#matter@matter:harbour_v_oakes
+case_file:valuation_report#guest@user:dr_okafor
+case_file:trust_tax_advice#matter@matter:orchard_trust

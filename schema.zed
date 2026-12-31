@@ -1,0 +1,21 @@
+definition user {}
+
+definition team {
+    relation member: user
+}
+
+definition matter {
+    relation lead: user
+    relation staff: user | team#member
+    relation screened: user
+    permission view = (lead + staff) - screened
+    permission edit = lead - screened
+}
+
+definition case_file {
+    relation matter: matter
+    relation author: user
+    relation guest: user
+    permission view = matter->view + ((author + guest) - matter->screened)
+    permission edit = (author + matter->edit) - matter->screened
+}
