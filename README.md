@@ -1,7 +1,8 @@
 # Case file search: SpiceDB ReBAC + Qdrant + Ollama
 ## Permission Aware RAG
 
-<img width="706" height="663" alt="Screenshot_2027-01-01_11-16-43" src="https://github.com/user-attachments/assets/6877e517-a42c-4b8e-be3b-317e823767f7" />
+<img width="703" height="661" alt="Screenshot from 2027-01-01 11-19-05" src="https://github.com/user-attachments/assets/ea8b345b-eee9-4b3e-baa7-2e43e3a56162" />
+
 
 ## Layout
 ```
