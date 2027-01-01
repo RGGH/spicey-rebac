@@ -1,5 +1,7 @@
 # Case file search: SpiceDB ReBAC + Qdrant + Ollama
 
+<img width="706" height="663" alt="Screenshot_2027-01-01_11-16-43" src="https://github.com/user-attachments/assets/6877e517-a42c-4b8e-be3b-317e823767f7" />
+
 ## Layout
 ```
 rebac-search/
