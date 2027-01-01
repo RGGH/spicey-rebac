@@ -20,7 +20,7 @@ rebac-search/
 ├── seed_qdrant.py
 ├── revoke.py
 ├── test_access.py
-└── assets/avatars/     your four images
+└── assets/avatars/     the four avatar images
 ```
 
 ## Setup
